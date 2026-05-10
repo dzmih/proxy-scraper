@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(New-Item -ItemType Directory -Force -Path \"C:\\\\webscra\\\\scraper\")",
+      "Bash(Out-Null)",
+      "Bash(New-Item -ItemType Directory -Force -Path \"C:\\\\webscra\\\\tests\")",
+      "Bash(Write-Output \"Directories created\")",
+      "Bash(python -c ' *)",
+      "Bash(python3 -c ' *)",
+      "PowerShell(Get-Command py, python, python3 -ErrorAction SilentlyContinue)"
+    ]
+  }
+}
